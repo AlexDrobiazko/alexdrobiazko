@@ -18,16 +18,16 @@ Postman • Git • Docker • CI/CD
 Databases:
 PostgreSQL • SQL
 
-- 🌱 I’m currently learning advanced database testing, API contract testing, and improving my DevOps skills related to automated testing (Docker, CI/CD pipelines, and test environments).
+🌱 I’m currently learning advanced database testing, API contract testing, and improving my DevOps skills related to automated testing (Docker, CI/CD pipelines, and test environments).
 
-- 👯 I’m looking to collaborate on open-source projects related to test automation, Python testing frameworks, and QA tools that improve software quality and reliability.
+👯 I’m looking to collaborate on open-source projects related to test automation, Python testing frameworks, and QA tools that improve software quality and reliability.
 
-- 💬 Ask me about:
+💬 Ask me about:
     - Test automation with Python
     - API testing
     - Test framework architecture
     - QA best practices
     - System and integration testing
 
-- 📫 How to reach me:
+📫 How to reach me:
     - Email: drobyazko.sabo@gmail.com
